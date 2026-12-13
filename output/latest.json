@@ -1,85 +1,20 @@
 {
-  "generated_at": "2026-12-12T22:14:36.245230+00:00",
-  "new_count": 6,
-  "candidate_count": 1908,
+  "generated_at": "2026-12-13T21:41:31.557073+00:00",
+  "new_count": 1,
+  "candidate_count": 1906,
   "articles": [
     {
-      "journal": "Socio-Economic Review",
-      "journal_id": "j007",
-      "title": "Correction to: Outsider orbit: segmentation of employment trajectories and feminisation of outsiders in South Korea",
-      "url": "https://academic.oup.com/ser/advance-article/doi/10.1093/ser/mwag077/9221984?rss=1",
-      "doi": "10.1093/ser/mwag077",
-      "published": "2026-12-11T00:00:00+00:00",
-      "updated": "2026-12-11T00:00:00+00:00",
+      "journal": "Past & Present",
+      "journal_id": "j009",
+      "title": "Jewish–Muslim marketplace confrontations, the 1934 anti-Jewish riots, and the right to the city in colonial Constantine*",
+      "url": "https://academic.oup.com/past/advance-article/doi/10.1093/pastj/gtag036/9230186?rss=1",
+      "doi": "10.1093/pastj/gtag036",
+      "published": "2026-12-13T00:00:00+00:00",
+      "updated": "2026-12-13T00:00:00+00:00",
       "item_type": null,
       "source": "publisher:advance",
       "issue": null,
       "stage": null
-    },
-    {
-      "journal": "The Journal of Imperial and Commonwealth History",
-      "journal_id": "j064",
-      "title": "Empire through the Looking Glass: Late Eighteenth-Century Colonial Knowledge of Burma",
-      "url": "https://doi.org/10.1080/03086534.2026.2767051",
-      "doi": "10.1080/03086534.2026.2767051",
-      "published": "2026-12-12T00:00:00",
-      "updated": "2026-12-12T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "The Journal of Imperial and Commonwealth History",
-      "journal_id": "j064",
-      "title": "Elgin Street: Imperial Memory and the Unequal City",
-      "url": "https://doi.org/10.1080/03086534.2026.2769974",
-      "doi": "10.1080/03086534.2026.2769974",
-      "published": "2026-12-12T00:00:00",
-      "updated": "2026-12-12T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "Contemporary South Asia",
-      "journal_id": "j078",
-      "title": "Erasing the embodied: national identity debates and the silencing of women’s voices in Bangla folk songs",
-      "url": "https://doi.org/10.1080/09584935.2026.2772817",
-      "doi": "10.1080/09584935.2026.2772817",
-      "published": "2026-12-12T00:00:00",
-      "updated": "2026-12-12T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "Contemporary South Asia",
-      "journal_id": "j078",
-      "title": "Paradox of women’s empowerment in Durga Vahini: militant role in public sphere",
-      "url": "https://doi.org/10.1080/09584935.2026.2755933",
-      "doi": "10.1080/09584935.2026.2755933",
-      "published": "2026-12-12T00:00:00",
-      "updated": "2026-12-12T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "Contemporary South Asia",
-      "journal_id": "j078",
-      "title": "The convergence of the religious and the commercial: a linguistic and semiotic landscape account of a Buddhist enclave ‘Little Tibet’ in Kathmandu’s Boudhanath area",
-      "url": "https://doi.org/10.1080/09584935.2026.2765307",
-      "doi": "10.1080/09584935.2026.2765307",
-      "published": "2026-12-12T00:00:00",
-      "updated": "2026-12-12T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
     }
   ],
   "source_stats": {
@@ -134,7 +69,7 @@
     "j049": 14,
     "j050": 11,
     "j051": 16,
-    "j052": 69,
+    "j052": 68,
     "j053": 17,
     "j054": 9,
     "j055": 27,
@@ -155,7 +90,7 @@
     "j070": 34,
     "j071": 9,
     "j072": 21,
-    "j073": 20,
+    "j073": 19,
     "j074": 10,
     "j075": 52,
     "j076": 28,
@@ -529,9 +464,9 @@
     "j052": {
       "issue": true,
       "advance": true,
-      "records": 69,
+      "records": 68,
       "raw_records": 109,
-      "stale_rejected": 40
+      "stale_rejected": 41
     },
     "j053": {
       "issue": true,
@@ -722,13 +657,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 20,
-      "raw_records": 20,
+      "records": 19,
+      "raw_records": 19,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 12,
+      "tandf_issue_records": 11,
       "tandf_online_first_records": 8,
-      "crossref_records": 20
+      "crossref_records": 19
     },
     "j074": {
       "issue": false,
@@ -805,6 +740,6 @@
   },
   "quality_control": {
     "publisher_max_age_days": 540,
-    "stale_records_rejected": 161
+    "stale_records_rejected": 162
   }
 }
