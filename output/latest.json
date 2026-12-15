@@ -1,25 +1,103 @@
 {
-  "generated_at": "2026-12-13T21:41:31.557073+00:00",
-  "new_count": 1,
+  "generated_at": "2026-12-15T01:52:36.905936+00:00",
+  "new_count": 7,
   "candidate_count": 1906,
   "articles": [
     {
-      "journal": "Past & Present",
-      "journal_id": "j009",
-      "title": "Jewish–Muslim marketplace confrontations, the 1934 anti-Jewish riots, and the right to the city in colonial Constantine*",
-      "url": "https://academic.oup.com/past/advance-article/doi/10.1093/pastj/gtag036/9230186?rss=1",
-      "doi": "10.1093/pastj/gtag036",
-      "published": "2026-12-13T00:00:00+00:00",
-      "updated": "2026-12-13T00:00:00+00:00",
+      "journal": "The English Historical Review",
+      "journal_id": "j002",
+      "title": "Provincialising Oxford: Empire, Religion, and the Idea of the University*",
+      "url": "https://academic.oup.com/ehr/advance-article/doi/10.1093/ehr/ceag231/9238830?rss=1",
+      "doi": "10.1093/ehr/ceag231",
+      "published": "2026-12-14T00:00:00+00:00",
+      "updated": "2026-12-14T00:00:00+00:00",
       "item_type": null,
       "source": "publisher:advance",
       "issue": null,
       "stage": null
+    },
+    {
+      "journal": "Bulletin of the Institute of Classical Studies",
+      "journal_id": "j061",
+      "title": "Mobility, interaction, and systemic stress: the Terramare culture in the context of the LBA crisis*",
+      "url": "https://academic.oup.com/bics/advance-article/doi/10.1093/bics/qbag044/9238701?rss=1",
+      "doi": "10.1093/bics/qbag044",
+      "published": "2026-12-14T00:00:00+00:00",
+      "updated": "2026-12-14T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Global Intellectual History",
+      "journal_id": "j069",
+      "title": "Global Contexts, East Asia, and the Identity of the History of Ideas Revisited: A Dialogue on Political Thinking",
+      "url": "https://doi.org/10.1080/23801883.2026.2766961",
+      "doi": "10.1080/23801883.2026.2766961",
+      "published": "2026-12-14T00:00:00",
+      "updated": "2026-12-14T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "‘Everybody was bawling and crying’: deindustrialization and working-class experiences in Indiana’s auto industry, 1930–1980",
+      "url": "https://doi.org/10.1080/0023656x.2026.2775456",
+      "doi": "10.1080/0023656x.2026.2775456",
+      "published": "2026-12-14T00:00:00",
+      "updated": "2026-12-14T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "Contested power: how was Shanghai electrical workers’ bargaining power remade? (1925–1934)",
+      "url": "https://doi.org/10.1080/0023656x.2026.2775440",
+      "doi": "10.1080/0023656x.2026.2775440",
+      "published": "2026-12-13T00:00:00",
+      "updated": "2026-12-14T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "South Asia: Journal of South Asian Studies",
+      "journal_id": "j079",
+      "title": "Constitutional Morality on Trial: The Sabarimala Reference, Religious-Denominational Authority, and the Limits of Gender Equality in 2026",
+      "url": "https://doi.org/10.1080/00856401.2026.2760720",
+      "doi": "10.1080/00856401.2026.2760720",
+      "published": "2026-12-13T00:00:00",
+      "updated": "2026-12-13T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "South Asia: Journal of South Asian Studies",
+      "journal_id": "j079",
+      "title": "Negotiating Sovereignty: The Unmaking of a ‘Little Kingdom’ in the Western Himalayas (1815–68)",
+      "url": "https://doi.org/10.1080/00856401.2026.2759374",
+      "doi": "10.1080/00856401.2026.2759374",
+      "published": "2026-12-13T00:00:00",
+      "updated": "2026-12-13T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
     }
   ],
   "source_stats": {
     "j001": 8,
-    "j002": 62,
+    "j002": 59,
     "j003": 25,
     "j004": 16,
     "j005": 229,
@@ -86,17 +164,17 @@
     "j066": 31,
     "j067": 27,
     "j068": 15,
-    "j069": 28,
+    "j069": 29,
     "j070": 34,
     "j071": 9,
     "j072": 21,
     "j073": 19,
     "j074": 10,
-    "j075": 52,
+    "j075": 54,
     "j076": 28,
     "j077": 10,
-    "j078": 73,
-    "j079": 46
+    "j078": 72,
+    "j079": 47
   },
   "source_availability": {
     "j001": {
@@ -109,8 +187,8 @@
     "j002": {
       "issue": true,
       "advance": true,
-      "records": 62,
-      "raw_records": 62,
+      "records": 59,
+      "raw_records": 59,
       "stale_rejected": 0
     },
     "j003": {
@@ -609,13 +687,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 28,
-      "raw_records": 28,
+      "records": 29,
+      "raw_records": 29,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 0,
-      "tandf_online_first_records": 28,
-      "crossref_records": 28
+      "tandf_online_first_records": 29,
+      "crossref_records": 29
     },
     "j070": {
       "issue": false,
@@ -681,13 +759,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 52,
-      "raw_records": 52,
+      "records": 54,
+      "raw_records": 54,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 2,
-      "tandf_online_first_records": 50,
-      "crossref_records": 52
+      "tandf_online_first_records": 52,
+      "crossref_records": 54
     },
     "j076": {
       "issue": false,
@@ -717,25 +795,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 73,
-      "raw_records": 73,
+      "records": 72,
+      "raw_records": 72,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 22,
-      "tandf_online_first_records": 51,
-      "crossref_records": 73
+      "tandf_online_first_records": 50,
+      "crossref_records": 72
     },
     "j079": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 46,
-      "raw_records": 46,
+      "records": 47,
+      "raw_records": 47,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 29,
-      "tandf_online_first_records": 17,
-      "crossref_records": 46
+      "tandf_issue_records": 28,
+      "tandf_online_first_records": 19,
+      "crossref_records": 47
     }
   },
   "quality_control": {
