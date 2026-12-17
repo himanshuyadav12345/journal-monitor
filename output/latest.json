@@ -1,15 +1,145 @@
 {
-  "generated_at": "2026-12-16T17:19:24.765788+00:00",
-  "new_count": 2,
+  "generated_at": "2026-12-17T13:13:18.770898+00:00",
+  "new_count": 13,
   "candidate_count": 1902,
   "articles": [
     {
-      "journal": "Settler Colonial Studies",
-      "journal_id": "j065",
-      "title": "The benevolence myth: settler colonialism and the governance of Indigenous family life in Australia",
-      "url": "https://doi.org/10.1080/2201473x.2026.2772651",
-      "doi": "10.1080/2201473x.2026.2772651",
-      "published": "2026-12-15T00:00:00",
+      "journal": "Journal of Social History",
+      "journal_id": "j004",
+      "title": "Bed Lodgers, (Unchosen) Intimacy, and Sexual Violence: Shared Housing in Habsburg Central Europe, 1880–1930",
+      "url": "https://doi.org/10.1093/jsh/shag063",
+      "doi": "10.1093/jsh/shag063",
+      "published": "2026-12-17T00:00:00",
+      "updated": "2026-10-24T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Journal of Social History",
+      "journal_id": "j004",
+      "title": "Cemetery as a Dwelling Place: Space-craft, Belonging, and Exhuming the Dead in Colonial Onitsha, Nigeria",
+      "url": "https://doi.org/10.1093/jsh/shag060",
+      "doi": "10.1093/jsh/shag060",
+      "published": "2026-12-17T00:00:00",
+      "updated": "2026-10-17T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Journal of Social History",
+      "journal_id": "j004",
+      "title": "“A benign Lernaean Hydra”: tourism, the press, and the nation on display in Greece, 1945–1990",
+      "url": "https://doi.org/10.1093/jsh/shag067",
+      "doi": "10.1093/jsh/shag067",
+      "published": "2026-12-16T00:00:00",
+      "updated": "2026-11-24T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Journal of Social History",
+      "journal_id": "j004",
+      "title": "Lviv’s station building as a place of residence: curricula vitae of railway workers around 1900",
+      "url": "https://doi.org/10.1093/jsh/shag055",
+      "doi": "10.1093/jsh/shag055",
+      "published": "2026-12-16T00:00:00",
+      "updated": "2026-10-02T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Socio-Economic Review",
+      "journal_id": "j007",
+      "title": "The finance-energy-carbon trading nexus: from physical to financial assets",
+      "url": "https://academic.oup.com/ser/advance-article/doi/10.1093/ser/mwag083/9258332?rss=1",
+      "doi": "10.1093/ser/mwag083",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "European Review of Economic History",
+      "journal_id": "j054",
+      "title": "The Right Time and Place? Agricultural Development, Poverty, and Irish Place-Based Policy 1891–1909",
+      "url": "https://academic.oup.com/ereh/advance-article/doi/10.1093/ereh/heag032/9258304?rss=1",
+      "doi": "10.1093/ereh/heag032",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "European Review of Economic History",
+      "journal_id": "j054",
+      "title": "Subtle Frauds and Deceits: A Speculative Model of Concealed Trade and Shipping in Tudor England",
+      "url": "https://academic.oup.com/ereh/advance-article/doi/10.1093/ereh/heag031/9212446?rss=1",
+      "doi": "10.1093/ereh/heag031",
+      "published": "2026-12-10T00:00:00+00:00",
+      "updated": "2026-12-10T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "European Review of Economic History",
+      "journal_id": "j054",
+      "title": "Viking Settlement, Power Dynamics, and Serfdom in Medieval England",
+      "url": "https://academic.oup.com/ereh/advance-article/doi/10.1093/ereh/heag035/9212410?rss=1",
+      "doi": "10.1093/ereh/heag035",
+      "published": "2026-12-10T00:00:00+00:00",
+      "updated": "2026-12-10T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Sociology of Religion",
+      "journal_id": "j056",
+      "title": "Comics, Culture, and Religion Faith Imagined.Edited by KEES DE GROOT",
+      "url": "https://academic.oup.com/socrel/advance-article/doi/10.1093/socrel/srag027/9258327?rss=1",
+      "doi": "10.1093/socrel/srag027",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Sociology of Religion",
+      "journal_id": "j056",
+      "title": "Why Religion Went Obsolete: The Demise of Traditional Faith in America, by CHRISTIAN SMITH",
+      "url": "https://academic.oup.com/socrel/advance-article/doi/10.1093/socrel/srag018/9258326?rss=1",
+      "doi": "10.1093/socrel/srag018",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "item_type": null,
+      "source": "publisher:advance",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "South Asian History & Culture",
+      "journal_id": "j073",
+      "title": "A woman. A city. The living, the dead and the undead a conversation with Madhuja Mukherjee on her film Deep6",
+      "url": "https://doi.org/10.1080/19472498.2026.2769608",
+      "doi": "10.1080/19472498.2026.2769608",
+      "published": "2026-12-16T00:00:00",
       "updated": "2026-12-16T00:00:00",
       "item_type": "journal-article",
       "source": "crossref:online_first",
@@ -17,13 +147,26 @@
       "stage": "online_first"
     },
     {
-      "journal": "Intellectual History Review",
-      "journal_id": "j070",
-      "title": "From idealism to contingency:\n                    <scp>t</scp>\n                    he significance of Michael Oakeshott’s philosophy of history",
-      "url": "https://doi.org/10.1080/17496977.2026.2769630",
-      "doi": "10.1080/17496977.2026.2769630",
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "Accounting for compulsory rural labour in Turkey 1942 to 1951",
+      "url": "https://doi.org/10.1080/0023656x.2026.2779799",
+      "doi": "10.1080/0023656x.2026.2779799",
+      "published": "2026-12-17T00:00:00",
+      "updated": "2026-12-17T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Cultural and Social History",
+      "journal_id": "j076",
+      "title": "Transgressive Modernity: Gambling, Travel Culture, and the Rise of Macau as a Tourist City, 1850–1930",
+      "url": "https://doi.org/10.1080/14780038.2026.2771668",
+      "doi": "10.1080/14780038.2026.2771668",
       "published": "2026-12-16T00:00:00",
-      "updated": "2026-12-16T00:00:00",
+      "updated": "2026-12-17T00:00:00",
       "item_type": "journal-article",
       "source": "crossref:online_first",
       "issue": null,
@@ -34,21 +177,21 @@
     "j001": 8,
     "j002": 59,
     "j003": 25,
-    "j004": 16,
+    "j004": 20,
     "j005": 229,
     "j006": 14,
     "j007": 22,
     "j008": 20,
     "j009": 10,
-    "j010": 22,
+    "j010": 7,
     "j011": 14,
     "j012": 12,
     "j013": 8,
     "j014": 9,
-    "j015": 46,
-    "j016": 13,
-    "j017": 21,
-    "j018": 53,
+    "j015": 60,
+    "j016": 19,
+    "j017": 36,
+    "j018": 94,
     "j019": 24,
     "j020": 24,
     "j021": 26,
@@ -60,7 +203,7 @@
     "j027": 8,
     "j028": 28,
     "j029": 28,
-    "j030": 38,
+    "j030": 36,
     "j031": 34,
     "j032": 200,
     "j033": 22,
@@ -82,11 +225,11 @@
     "j049": 14,
     "j050": 11,
     "j051": 16,
-    "j052": 68,
+    "j052": 124,
     "j053": 17,
-    "j054": 9,
+    "j054": 11,
     "j055": 27,
-    "j056": 5,
+    "j056": 6,
     "j057": 15,
     "j058": 89,
     "j059": 8,
@@ -95,7 +238,7 @@
     "j062": 4,
     "j063": 11,
     "j064": 89,
-    "j065": 27,
+    "j065": 26,
     "j066": 31,
     "j067": 27,
     "j068": 15,
@@ -103,10 +246,10 @@
     "j070": 35,
     "j071": 19,
     "j072": 20,
-    "j073": 18,
+    "j073": 19,
     "j074": 10,
-    "j075": 54,
-    "j076": 28,
+    "j075": 55,
+    "j076": 29,
     "j077": 10,
     "j078": 63,
     "j079": 46
@@ -137,13 +280,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 16,
-      "raw_records": 16,
+      "records": 20,
+      "raw_records": 20,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 0,
-      "tandf_online_first_records": 16,
-      "crossref_records": 16
+      "tandf_online_first_records": 20,
+      "crossref_records": 20
     },
     "j005": {
       "issue": true,
@@ -183,8 +326,8 @@
     "j010": {
       "issue": true,
       "advance": true,
-      "records": 22,
-      "raw_records": 22,
+      "records": 7,
+      "raw_records": 7,
       "stale_rejected": 0
     },
     "j011": {
@@ -218,30 +361,30 @@
     "j015": {
       "issue": true,
       "advance": true,
-      "records": 46,
-      "raw_records": 46,
+      "records": 60,
+      "raw_records": 60,
       "stale_rejected": 0
     },
     "j016": {
       "issue": true,
       "advance": true,
-      "records": 13,
-      "raw_records": 13,
+      "records": 19,
+      "raw_records": 19,
       "stale_rejected": 0
     },
     "j017": {
       "issue": true,
       "advance": true,
-      "records": 21,
-      "raw_records": 21,
+      "records": 36,
+      "raw_records": 36,
       "stale_rejected": 0
     },
     "j018": {
       "issue": true,
       "advance": true,
-      "records": 53,
-      "raw_records": 54,
-      "stale_rejected": 1
+      "records": 94,
+      "raw_records": 96,
+      "stale_rejected": 2
     },
     "j019": {
       "issue": true,
@@ -323,9 +466,9 @@
     "j030": {
       "issue": true,
       "advance": true,
-      "records": 38,
+      "records": 36,
       "raw_records": 38,
-      "stale_rejected": 0
+      "stale_rejected": 2
     },
     "j031": {
       "issue": true,
@@ -477,9 +620,9 @@
     "j052": {
       "issue": true,
       "advance": true,
-      "records": 68,
-      "raw_records": 109,
-      "stale_rejected": 41
+      "records": 124,
+      "raw_records": 200,
+      "stale_rejected": 76
     },
     "j053": {
       "issue": true,
@@ -491,8 +634,8 @@
     "j054": {
       "issue": true,
       "advance": true,
-      "records": 9,
-      "raw_records": 9,
+      "records": 11,
+      "raw_records": 11,
       "stale_rejected": 0
     },
     "j055": {
@@ -505,8 +648,8 @@
     "j056": {
       "issue": true,
       "advance": true,
-      "records": 5,
-      "raw_records": 11,
+      "records": 6,
+      "raw_records": 12,
       "stale_rejected": 6
     },
     "j057": {
@@ -574,13 +717,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 27,
-      "raw_records": 27,
+      "records": 26,
+      "raw_records": 26,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 9,
-      "tandf_online_first_records": 18,
-      "crossref_records": 27
+      "tandf_online_first_records": 17,
+      "crossref_records": 26
     },
     "j066": {
       "issue": false,
@@ -670,13 +813,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 18,
-      "raw_records": 18,
+      "records": 19,
+      "raw_records": 19,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 10,
-      "tandf_online_first_records": 8,
-      "crossref_records": 18
+      "tandf_online_first_records": 9,
+      "crossref_records": 19
     },
     "j074": {
       "issue": false,
@@ -694,25 +837,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 54,
-      "raw_records": 54,
+      "records": 55,
+      "raw_records": 55,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 2,
-      "tandf_online_first_records": 52,
-      "crossref_records": 54
+      "tandf_online_first_records": 53,
+      "crossref_records": 55
     },
     "j076": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 28,
-      "raw_records": 28,
+      "records": 29,
+      "raw_records": 29,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 6,
-      "tandf_online_first_records": 22,
-      "crossref_records": 28
+      "tandf_online_first_records": 23,
+      "crossref_records": 29
     },
     "j077": {
       "issue": false,
@@ -753,6 +896,6 @@
   },
   "quality_control": {
     "publisher_max_age_days": 540,
-    "stale_records_rejected": 160
+    "stale_records_rejected": 198
   }
 }
