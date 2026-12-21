@@ -1,20 +1,124 @@
 {
-  "generated_at": "2026-12-20T12:22:39.610102+00:00",
-  "new_count": 1,
-  "candidate_count": 1904,
+  "generated_at": "2026-12-21T15:30:38.596236+00:00",
+  "new_count": 9,
+  "candidate_count": 1742,
   "articles": [
     {
-      "journal": "Law, Culture and the Humanities",
-      "journal_id": "j052",
-      "title": "Legal Technologies and the Bodies",
-      "url": "https://journals.sagepub.com/doi/abs/10.1177/17438721261495713?ai=2b4&mi=ehikzz&af=R",
-      "doi": "10.1177/17438721261495713",
-      "published": null,
-      "updated": "2026-12-20T05:46:58+00:00",
+      "journal": "The English Historical Review",
+      "journal_id": "j002",
+      "title": "Negotiating Propaganda in Early Modern Europe. Diplomacy and the Making of Salmasius’ Defensio Regia (1649–1650)*",
+      "url": "https://academic.oup.com/ehr/advance-article/doi/10.1093/ehr/ceag294/9261569?rss=1",
+      "doi": "10.1093/ehr/ceag294",
+      "published": "2026-12-20T00:00:00+00:00",
+      "updated": "2026-12-20T00:00:00+00:00",
       "item_type": null,
-      "source": "publisher:issue",
+      "source": "publisher:advance",
       "issue": null,
       "stage": null
+    },
+    {
+      "journal": "Bulletin of SOAS",
+      "journal_id": "j036",
+      "title": "Paul D. Wordsworth:\n                    <i>Moving in the Margins: Desert Travel and Power in Medieval Central Asia.</i>\n                    Leiden: Brill, 2024. ISBN 9789004534872.",
+      "url": "https://doi.org/10.1017/s0041977x26101487",
+      "doi": "10.1017/s0041977x26101487",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref_recent",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Bulletin of SOAS",
+      "journal_id": "j036",
+      "title": "Stanisław Adam Jaśkowski and Anna Jolly:\n                    <i>Letters in Silk Pouches. Diplomatic Correspondence from the Safavid Court in the Swedish National Archives.</i>\n                    (Handlingar Antikvariska Serien 61.) 176 pp. Stockholm: Kungl. Vitterhets Historie och Antikvitets Akademien, 2026. ISBN 9789188763716.",
+      "url": "https://doi.org/10.1017/s0041977x26101499",
+      "doi": "10.1017/s0041977x26101499",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref_recent",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Bulletin of SOAS",
+      "journal_id": "j036",
+      "title": "LOTHAR LEDDEROSE (series editor):\n                    <i>Buddhist Stone Sutras in China. Sichuan Province</i>\n                    , vol. 6:\n                    <i>Wofoyuan Section H</i>\n                    . Edited by Tsai Suey-Ling and Sun Hua. x, 508 pp. Wiesbaden: Harrassowitz Verlag; Hangzhou: China Academy of Art Press, 2025.\n                    <scp>ISBN</scp>\n                    9783447122832.",
+      "url": "https://doi.org/10.1017/s0041977x26101414",
+      "doi": "10.1017/s0041977x26101414",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref_recent",
+      "issue": null,
+      "stage": null
+    },
+    {
+      "journal": "Intellectual History Review",
+      "journal_id": "j070",
+      "title": "“Righteous indignation” and jealousy in seventeenth-century France: from Descartes to the pulpit",
+      "url": "https://doi.org/10.1080/17496977.2026.2772919",
+      "doi": "10.1080/17496977.2026.2772919",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Intellectual History Review",
+      "journal_id": "j070",
+      "title": "The indignant blush",
+      "url": "https://doi.org/10.1080/17496977.2026.2772722",
+      "doi": "10.1080/17496977.2026.2772722",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "Enforcing resistance: police labor militancy and governmental authority in New York, 1968–1980",
+      "url": "https://doi.org/10.1080/0023656x.2026.2783316",
+      "doi": "10.1080/0023656x.2026.2783316",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "Illnesses and occupational accidents among Vietnamese migrant construction workers in Laos: colonial labour policies and Vietnamese perspectives",
+      "url": "https://doi.org/10.1080/0023656x.2026.2780722",
+      "doi": "10.1080/0023656x.2026.2780722",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
+    },
+    {
+      "journal": "Labor History",
+      "journal_id": "j075",
+      "title": "The costs of restoring rickshaw service: rental disputes, workers’ livelihoods, and municipal administration in Japanese-occupied Nanjing, 1937–1944",
+      "url": "https://doi.org/10.1080/0023656x.2026.2781978",
+      "doi": "10.1080/0023656x.2026.2781978",
+      "published": "2026-12-21T00:00:00",
+      "updated": "2026-12-21T00:00:00",
+      "item_type": "journal-article",
+      "source": "crossref:online_first",
+      "issue": null,
+      "stage": "online_first"
     }
   ],
   "source_stats": {
@@ -27,15 +131,15 @@
     "j007": 22,
     "j008": 20,
     "j009": 10,
-    "j010": 7,
-    "j011": 14,
+    "j010": 0,
+    "j011": 0,
     "j012": 12,
     "j013": 8,
-    "j014": 8,
-    "j015": 46,
-    "j016": 13,
-    "j017": 21,
-    "j018": 53,
+    "j014": 7,
+    "j015": 39,
+    "j016": 6,
+    "j017": 7,
+    "j018": 5,
     "j019": 24,
     "j020": 24,
     "j021": 26,
@@ -53,7 +157,7 @@
     "j033": 22,
     "j034": 48,
     "j035": 17,
-    "j036": 3,
+    "j036": 6,
     "j037": 28,
     "j038": 18,
     "j039": 16,
@@ -69,8 +173,8 @@
     "j049": 14,
     "j050": 11,
     "j051": 16,
-    "j052": 69,
-    "j053": 17,
+    "j052": 13,
+    "j053": 7,
     "j054": 11,
     "j055": 27,
     "j056": 6,
@@ -81,7 +185,7 @@
     "j061": 14,
     "j062": 4,
     "j063": 11,
-    "j064": 89,
+    "j064": 88,
     "j065": 26,
     "j066": 31,
     "j067": 27,
@@ -92,11 +196,11 @@
     "j072": 19,
     "j073": 19,
     "j074": 10,
-    "j075": 56,
+    "j075": 59,
     "j076": 29,
     "j077": 10,
     "j078": 62,
-    "j079": 47
+    "j079": 44
   },
   "source_availability": {
     "j001": {
@@ -170,15 +274,15 @@
     "j010": {
       "issue": true,
       "advance": true,
-      "records": 7,
-      "raw_records": 7,
+      "records": 0,
+      "raw_records": 0,
       "stale_rejected": 0
     },
     "j011": {
       "issue": true,
       "advance": true,
-      "records": 14,
-      "raw_records": 14,
+      "records": 0,
+      "raw_records": 0,
       "stale_rejected": 0
     },
     "j012": {
@@ -198,37 +302,37 @@
     "j014": {
       "issue": true,
       "advance": true,
-      "records": 8,
-      "raw_records": 8,
+      "records": 7,
+      "raw_records": 7,
       "stale_rejected": 0
     },
     "j015": {
       "issue": true,
       "advance": true,
-      "records": 46,
-      "raw_records": 46,
+      "records": 39,
+      "raw_records": 39,
       "stale_rejected": 0
     },
     "j016": {
       "issue": true,
       "advance": true,
-      "records": 13,
-      "raw_records": 13,
+      "records": 6,
+      "raw_records": 6,
       "stale_rejected": 0
     },
     "j017": {
       "issue": true,
       "advance": true,
-      "records": 21,
-      "raw_records": 21,
+      "records": 7,
+      "raw_records": 7,
       "stale_rejected": 0
     },
     "j018": {
       "issue": true,
       "advance": true,
-      "records": 53,
-      "raw_records": 54,
-      "stale_rejected": 1
+      "records": 5,
+      "raw_records": 5,
+      "stale_rejected": 0
     },
     "j019": {
       "issue": true,
@@ -352,8 +456,8 @@
     "j036": {
       "issue": true,
       "advance": false,
-      "records": 3,
-      "raw_records": 3,
+      "records": 6,
+      "raw_records": 6,
       "stale_rejected": 0
     },
     "j037": {
@@ -464,15 +568,15 @@
     "j052": {
       "issue": true,
       "advance": true,
-      "records": 69,
-      "raw_records": 110,
-      "stale_rejected": 41
+      "records": 13,
+      "raw_records": 13,
+      "stale_rejected": 0
     },
     "j053": {
       "issue": true,
       "advance": true,
-      "records": 17,
-      "raw_records": 17,
+      "records": 7,
+      "raw_records": 7,
       "stale_rejected": 0
     },
     "j054": {
@@ -549,13 +653,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 89,
-      "raw_records": 89,
+      "records": 88,
+      "raw_records": 88,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 13,
-      "tandf_online_first_records": 76,
-      "crossref_records": 89
+      "tandf_online_first_records": 75,
+      "crossref_records": 88
     },
     "j065": {
       "issue": false,
@@ -625,8 +729,8 @@
       "raw_records": 35,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 20,
-      "tandf_online_first_records": 15,
+      "tandf_issue_records": 18,
+      "tandf_online_first_records": 17,
       "crossref_records": 35
     },
     "j071": {
@@ -681,13 +785,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 56,
-      "raw_records": 56,
+      "records": 59,
+      "raw_records": 59,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 2,
-      "tandf_online_first_records": 54,
-      "crossref_records": 56
+      "tandf_online_first_records": 57,
+      "crossref_records": 59
     },
     "j076": {
       "issue": false,
@@ -729,17 +833,17 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 47,
-      "raw_records": 47,
+      "records": 44,
+      "raw_records": 44,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 27,
+      "tandf_issue_records": 24,
       "tandf_online_first_records": 20,
-      "crossref_records": 47
+      "crossref_records": 44
     }
   },
   "quality_control": {
     "publisher_max_age_days": 540,
-    "stale_records_rejected": 142
+    "stale_records_rejected": 100
   }
 }
