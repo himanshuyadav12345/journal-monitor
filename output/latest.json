@@ -1,55 +1,16 @@
 {
-  "generated_at": "2026-12-25T13:54:39.978741+00:00",
-  "new_count": 4,
-  "candidate_count": 1959,
+  "generated_at": "2026-12-26T13:13:52.340154+00:00",
+  "new_count": 1,
+  "candidate_count": 1858,
   "articles": [
-    {
-      "journal": "Journal of Social History",
-      "journal_id": "j004",
-      "title": "Populace, notables, and the “just” Sultan: the politics of Tanzimat tax revolts in Ottoman Anatolia (1840–1841)",
-      "url": "https://doi.org/10.1093/jsh/shag068",
-      "doi": "10.1093/jsh/shag068",
-      "published": "2026-12-24T00:00:00",
-      "updated": "2026-12-05T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "German History",
-      "journal_id": "j057",
-      "title": "The Making of Modern Eating: How the German Middle Class Forged the Way We Eat, 1780–1910. By Claudia Kreklau",
-      "url": "https://academic.oup.com/gh/advance-article/doi/10.1093/gerhis/ghag046/9285716?rss=1",
-      "doi": "10.1093/gerhis/ghag046",
-      "published": "2026-12-24T00:00:00+00:00",
-      "updated": "2026-12-24T00:00:00+00:00",
-      "item_type": null,
-      "source": "publisher:advance",
-      "issue": null,
-      "stage": null
-    },
     {
       "journal": "Labor History",
       "journal_id": "j075",
-      "title": "Hierarchical inversion or social perversion? Remuneration, status and class in late Soviet industrial society (the case of Armenia)",
-      "url": "https://doi.org/10.1080/0023656x.2026.2777951",
-      "doi": "10.1080/0023656x.2026.2777951",
-      "published": "2026-12-24T00:00:00",
-      "updated": "2026-12-24T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
-      "issue": null,
-      "stage": "online_first"
-    },
-    {
-      "journal": "Contemporary South Asia",
-      "journal_id": "j078",
-      "title": "Friendship within collective crypto-entrepreneurship: a sociological investigation of ICO hunting groups in Kerala, India",
-      "url": "https://doi.org/10.1080/09584935.2026.2765302",
-      "doi": "10.1080/09584935.2026.2765302",
-      "published": "2026-12-24T00:00:00",
-      "updated": "2026-12-25T00:00:00",
+      "title": "The neglected work loss of mothers without child care in the United States since the Family Support Act",
+      "url": "https://doi.org/10.1080/0023656x.2026.2784324",
+      "doi": "10.1080/0023656x.2026.2784324",
+      "published": "2026-12-26T00:00:00",
+      "updated": "2026-12-26T00:00:00",
       "item_type": "journal-article",
       "source": "crossref:online_first",
       "issue": null,
@@ -120,8 +81,8 @@
     "j061": 14,
     "j062": 4,
     "j063": 11,
-    "j064": 89,
-    "j065": 27,
+    "j064": 88,
+    "j065": 0,
     "j066": 31,
     "j067": 27,
     "j068": 15,
@@ -131,11 +92,11 @@
     "j072": 19,
     "j073": 19,
     "j074": 10,
-    "j075": 62,
-    "j076": 30,
+    "j075": 63,
+    "j076": 0,
     "j077": 10,
     "j078": 64,
-    "j079": 44
+    "j079": 0
   },
   "source_availability": {
     "j001": {
@@ -588,25 +549,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 89,
-      "raw_records": 89,
+      "records": 88,
+      "raw_records": 88,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 13,
-      "tandf_online_first_records": 76,
-      "crossref_records": 89
+      "tandf_online_first_records": 75,
+      "crossref_records": 88
     },
     "j065": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 27,
-      "raw_records": 27,
+      "records": 0,
+      "raw_records": 0,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 9,
-      "tandf_online_first_records": 18,
-      "crossref_records": 27
+      "tandf_issue_records": 0,
+      "tandf_online_first_records": 0,
+      "crossref_records": 0
     },
     "j066": {
       "issue": false,
@@ -720,25 +681,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 62,
-      "raw_records": 62,
+      "records": 63,
+      "raw_records": 63,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 2,
-      "tandf_online_first_records": 60,
-      "crossref_records": 62
+      "tandf_online_first_records": 61,
+      "crossref_records": 63
     },
     "j076": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 30,
-      "raw_records": 30,
+      "records": 0,
+      "raw_records": 0,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 6,
-      "tandf_online_first_records": 24,
-      "crossref_records": 30
+      "tandf_issue_records": 0,
+      "tandf_online_first_records": 0,
+      "crossref_records": 0
     },
     "j077": {
       "issue": false,
@@ -768,13 +729,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 44,
-      "raw_records": 44,
+      "records": 0,
+      "raw_records": 0,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 24,
-      "tandf_online_first_records": 20,
-      "crossref_records": 44
+      "tandf_issue_records": 0,
+      "tandf_online_first_records": 0,
+      "crossref_records": 0
     }
   },
   "quality_control": {
