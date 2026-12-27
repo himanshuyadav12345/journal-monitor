@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T13:13:52.340154+00:00",
+  "generated_at": "2026-12-27T13:26:32.642594+00:00",
   "new_count": 1,
-  "candidate_count": 1858,
+  "candidate_count": 1958,
   "articles": [
     {
-      "journal": "Labor History",
-      "journal_id": "j075",
-      "title": "The neglected work loss of mothers without child care in the United States since the Family Support Act",
-      "url": "https://doi.org/10.1080/0023656x.2026.2784324",
-      "doi": "10.1080/0023656x.2026.2784324",
+      "journal": "Journal of Social History",
+      "journal_id": "j004",
+      "title": "Archiving the Somber City: sexual pluralities, queer lives, and urban margins in Sait Faik’s Istanbul",
+      "url": "https://doi.org/10.1093/jsh/shag066",
+      "doi": "10.1093/jsh/shag066",
       "published": "2026-12-26T00:00:00",
-      "updated": "2026-12-26T00:00:00",
+      "updated": "2026-11-23T00:00:00",
       "item_type": "journal-article",
       "source": "crossref:online_first",
       "issue": null,
@@ -21,7 +21,7 @@
     "j001": 8,
     "j002": 59,
     "j003": 25,
-    "j004": 21,
+    "j004": 22,
     "j005": 229,
     "j006": 14,
     "j007": 22,
@@ -81,8 +81,8 @@
     "j061": 14,
     "j062": 4,
     "j063": 11,
-    "j064": 88,
-    "j065": 0,
+    "j064": 87,
+    "j065": 27,
     "j066": 31,
     "j067": 27,
     "j068": 15,
@@ -93,10 +93,10 @@
     "j073": 19,
     "j074": 10,
     "j075": 63,
-    "j076": 0,
+    "j076": 30,
     "j077": 10,
-    "j078": 64,
-    "j079": 0
+    "j078": 63,
+    "j079": 44
   },
   "source_availability": {
     "j001": {
@@ -124,13 +124,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 21,
-      "raw_records": 21,
+      "records": 22,
+      "raw_records": 22,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 0,
-      "tandf_online_first_records": 21,
-      "crossref_records": 21
+      "tandf_online_first_records": 22,
+      "crossref_records": 22
     },
     "j005": {
       "issue": true,
@@ -549,25 +549,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 88,
-      "raw_records": 88,
+      "records": 87,
+      "raw_records": 87,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 13,
-      "tandf_online_first_records": 75,
-      "crossref_records": 88
+      "tandf_online_first_records": 74,
+      "crossref_records": 87
     },
     "j065": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 0,
-      "raw_records": 0,
+      "records": 27,
+      "raw_records": 27,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 0,
-      "tandf_online_first_records": 0,
-      "crossref_records": 0
+      "tandf_issue_records": 9,
+      "tandf_online_first_records": 18,
+      "crossref_records": 27
     },
     "j066": {
       "issue": false,
@@ -693,13 +693,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 0,
-      "raw_records": 0,
+      "records": 30,
+      "raw_records": 30,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 0,
-      "tandf_online_first_records": 0,
-      "crossref_records": 0
+      "tandf_issue_records": 6,
+      "tandf_online_first_records": 24,
+      "crossref_records": 30
     },
     "j077": {
       "issue": false,
@@ -717,25 +717,25 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 64,
-      "raw_records": 64,
+      "records": 63,
+      "raw_records": 63,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 12,
+      "tandf_issue_records": 11,
       "tandf_online_first_records": 52,
-      "crossref_records": 64
+      "crossref_records": 63
     },
     "j079": {
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 0,
-      "raw_records": 0,
+      "records": 44,
+      "raw_records": 44,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
-      "tandf_issue_records": 0,
-      "tandf_online_first_records": 0,
-      "crossref_records": 0
+      "tandf_issue_records": 24,
+      "tandf_online_first_records": 20,
+      "crossref_records": 44
     }
   },
   "quality_control": {
