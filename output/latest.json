@@ -1,20 +1,33 @@
 {
-  "generated_at": "2026-12-27T13:26:32.642594+00:00",
-  "new_count": 1,
-  "candidate_count": 1958,
+  "generated_at": "2026-12-28T16:47:06.052851+00:00",
+  "new_count": 2,
+  "candidate_count": 1959,
   "articles": [
     {
-      "journal": "Journal of Social History",
-      "journal_id": "j004",
-      "title": "Archiving the Somber City: sexual pluralities, queer lives, and urban margins in Sait Faik’s Istanbul",
-      "url": "https://doi.org/10.1093/jsh/shag066",
-      "doi": "10.1093/jsh/shag066",
-      "published": "2026-12-26T00:00:00",
-      "updated": "2026-11-23T00:00:00",
-      "item_type": "journal-article",
-      "source": "crossref:online_first",
+      "journal": "European History Quarterly",
+      "journal_id": "j015",
+      "title": "Book Review: The Once and Future World Order: Why Global Civilization Will Survive the Decline of the West by Amitav Acharya",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/02656914261515018?ai=2b4&mi=ehikzz&af=R",
+      "doi": "10.1177/02656914261515018",
+      "published": null,
+      "updated": "2026-12-24T10:14:00+00:00",
+      "item_type": null,
+      "source": "publisher:issue",
       "issue": null,
-      "stage": "online_first"
+      "stage": null
+    },
+    {
+      "journal": "Law, Culture and the Humanities",
+      "journal_id": "j052",
+      "title": "Who Gets to End the Past? Victim Refusal and the Limits of Reconciliatory Authority",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/17438721261514740?ai=2b4&mi=ehikzz&af=R",
+      "doi": "10.1177/17438721261514740",
+      "published": null,
+      "updated": "2026-12-24T05:47:24+00:00",
+      "item_type": null,
+      "source": "publisher:issue",
+      "issue": null,
+      "stage": null
     }
   ],
   "source_stats": {
@@ -32,7 +45,7 @@
     "j012": 12,
     "j013": 8,
     "j014": 7,
-    "j015": 47,
+    "j015": 48,
     "j016": 13,
     "j017": 21,
     "j018": 53,
@@ -69,7 +82,7 @@
     "j049": 14,
     "j050": 11,
     "j051": 16,
-    "j052": 69,
+    "j052": 70,
     "j053": 17,
     "j054": 11,
     "j055": 27,
@@ -81,7 +94,7 @@
     "j061": 14,
     "j062": 4,
     "j063": 11,
-    "j064": 87,
+    "j064": 86,
     "j065": 27,
     "j066": 31,
     "j067": 27,
@@ -205,8 +218,8 @@
     "j015": {
       "issue": true,
       "advance": true,
-      "records": 47,
-      "raw_records": 47,
+      "records": 48,
+      "raw_records": 48,
       "stale_rejected": 0
     },
     "j016": {
@@ -464,8 +477,8 @@
     "j052": {
       "issue": true,
       "advance": true,
-      "records": 69,
-      "raw_records": 110,
+      "records": 70,
+      "raw_records": 111,
       "stale_rejected": 41
     },
     "j053": {
@@ -549,13 +562,13 @@
       "issue": false,
       "advance": false,
       "fallback": "crossref",
-      "records": 87,
-      "raw_records": 87,
+      "records": 86,
+      "raw_records": 86,
       "stale_rejected": 0,
       "tandf_rss_records": 0,
       "tandf_issue_records": 13,
-      "tandf_online_first_records": 74,
-      "crossref_records": 87
+      "tandf_online_first_records": 73,
+      "crossref_records": 86
     },
     "j065": {
       "issue": false,
